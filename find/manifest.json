@@ -8,7 +8,7 @@
       "id": "photo-license",
       "title": "Photo license",
       "paragraphs": [
-        "All delivered photos are provided under the Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license, unless different terms are agreed in writing."
+        "All of my photos are provided under the Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International (CC BY-NC-ND 4.0) license, unless different terms are agreed in writing."
       ],
       "links": [
         {
@@ -18,21 +18,26 @@
       ]
     },
     {
-      "id": "photo-usage",
-      "title": "Photo usage",
+      "id": "edits",
+      "title": "Editing",
       "paragraphs": [
-        "You may share unaltered photos for noncommercial purposes with proper attribution. Commercial use and sharing edited or altered versions require separate permission."
+        "You may not share altered photos. Commercial use and sharing altered versions require separate permission."
       ]
     },
-    {
-      "id": "raw-files",
-      "title": "RAW files",
+        {
+      "id": "photo-dist",
+      "title": "Distrubution",
       "paragraphs": [
-        "RAW files and other unedited source files are not provided."
+        "You are required by the license to tag/attribute any photos when posting."
       ]
     }
   ],
-  "destinations": [
+  "destinations": [  
+    {
+      "name": "Furry 1101 — December 4, 2026",
+      "description": "R.I.P. Middle",
+      "url": "https://photos.fiscon.cc/12-04-2026-Furry-1101/"
+    },
     {
       "name": "Bowling — November 14, 2026",
       "description": "CPFC Bowling Night",
